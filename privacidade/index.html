@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidade · Volare</title>
+  <meta name="description" content="Como o Volare, treinador de corrida para iPhone e Apple Watch, usa e protege seus dados.">
+  <link rel="alternate" hreflang="en" href="../privacy/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2326144d'/%3E%3Cpath fill='%23e8b84a' d='M31 58 4 10l10 2-2-6 9 6-1-7 8 9 6 32z'/%3E%3Cpath fill='%23e8b84a' d='M33 58 60 10l-10 2 2-6-9 6 1-7-8 9-6 32z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+
+  <header class="band">
+    <div class="wrap">
+      <a class="wordmark" href="../">
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path fill="#e8b84a" d="M31 58 4 10l10 2-2-6 9 6-1-7 8 9 6 32z"/>
+          <path fill="#e8b84a" d="M33 58 60 10l-10 2 2-6-9 6 1-7-8 9-6 32z"/>
+        </svg>
+        Volare
+      </a>
+      <a class="lang" href="../privacy/" hreflang="en" lang="en">English</a>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <h1>Política de privacidade</h1>
+    <p class="version">Versão beta, 27 de novembro de 2026</p>
+
+    <p class="note">Esta é a versão oficial da política. Existe uma <a href="../privacy/" hreflang="en">tradução em inglês</a>; se as duas forem diferentes, vale esta, em português.</p>
+
+    <section class="summary" aria-labelledby="resumo">
+      <h2 id="resumo">Em poucas palavras</h2>
+      <ul>
+        <li>O Volare lê seus treinos no Apple Saúde para montar e ajustar o seu plano de corrida.</li>
+        <li>Um resumo dos seus treinos vai para a Anthropic (Claude), nos Estados Unidos, que escreve o plano. Esse resumo nunca leva seu nome, seu e-mail, sua data de nascimento exata nem seu sexo.</li>
+        <li>Seus dados ficam guardados em servidores da Amazon Web Services em São Paulo.</li>
+        <li>Nunca lemos sua localização nem seus percursos. Não mostramos anúncios e não vendemos seus dados.</li>
+        <li>Você pode pedir uma cópia dos seus dados, corrigi-los ou apagá-los. Excluir a conta no app apaga seus dados de uma vez, com as poucas exceções da seção 8.</li>
+      </ul>
+    </section>
+
+    <nav class="toc" aria-labelledby="indice">
+      <h2 id="indice">Nesta página</h2>
+      <ol>
+        <li><a href="#responsavel">Quem é o responsável pelos seus dados</a></li>
+        <li><a href="#volare">O que é o Volare</a></li>
+        <li><a href="#dados">Quais dados usamos</a></li>
+        <li><a href="#finalidades">Para que usamos seus dados</a></li>
+        <li><a href="#base-legal">Base legal</a></li>
+        <li><a href="#compartilhamento">Com quem compartilhamos</a></li>
+        <li><a href="#transferencia">Transferência para fora do Brasil</a></li>
+        <li><a href="#retencao">Por quanto tempo guardamos</a></li>
+        <li><a href="#seguranca">Segurança</a></li>
+        <li><a href="#direitos">Seus direitos e como exercê-los</a></li>
+        <li><a href="#consentimento">Retirar o consentimento ou excluir a conta</a></li>
+        <li><a href="#idade">Só para maiores de 18 anos</a></li>
+        <li><a href="#site">Este site</a></li>
+        <li><a href="#mudancas">Mudanças nesta política</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="responsavel">1. Quem é o responsável pelos seus dados</h2>
+    <p>Durante o beta, o controlador dos seus dados (quem decide como eles são usados) é <strong>Caio Gazzola</strong>, pessoa física, criador do Volare. Quando a empresa do Volare for aberta, ela passará a ser a controladora. Nesse momento, vamos atualizar esta política e avisar você.</p>
+    <p>Caio também é o encarregado pelo tratamento de dados pessoais. Para qualquer assunto sobre seus dados, escreva para <a href="mailto:privacidade@volarerun.com">privacidade@volarerun.com</a>. Para outros assuntos: <a href="mailto:contato@volarerun.com">contato@volarerun.com</a>.</p>
+
+    <h2 id="volare">2. O que é o Volare</h2>
+    <p>O Volare é um treinador de corrida com inteligência artificial (IA) para quem tem iPhone e Apple Watch e está se preparando para uma prova: 5 km, 10 km, meia maratona ou maratona. Ele monta um plano de treino, envia cada treino para o app Exercício do Apple Watch, lê no Apple Saúde as corridas que você fez e ajusta o plano.</p>
+    <p>Neste beta, o Volare é gratuito, só por convite, no Brasil e em português. O app é distribuído pelo TestFlight, da Apple.</p>
+
+    <h2 id="dados">3. Quais dados usamos</h2>
+
+    <h3>3.1 Do Apple Saúde (só leitura, com a sua permissão)</h3>
+    <ul>
+      <li><strong>Suas corridas</strong>, registradas por qualquer app ou aparelho: início, duração, distância, frequência cardíaca média, se foi em ambiente interno ou externo, e a sequência de frequência cardíaca e ritmo ao longo da corrida (cerca de um ponto a cada 5 segundos).</li>
+      <li><strong>Outras atividades</strong> (treino cruzado), exceto caminhadas: tipo de atividade, início, duração e frequência cardíaca média.</li>
+      <li><strong>A avaliação de esforço</strong> que o Apple Saúde registra para cada treino.</li>
+      <li><strong>Estimativas de VO2 máx.</strong> e <strong>frequência cardíaca em repouso</strong>.</li>
+      <li><strong>Data de nascimento e sexo</strong>.</li>
+    </ul>
+    <p>O Volare não grava nada no Apple Saúde. Se você apagar um treino no Apple Saúde, apagamos também a nossa cópia.</p>
+
+    <h3>3.2 O que você nos informa</h3>
+    <ul>
+      <li>Seu objetivo: a prova que você quer correr e quando.</li>
+      <li>Sua disponibilidade para treinar e suas preferências de treino.</li>
+      <li>Suas respostas às perguntas depois de um treino, por exemplo por que você parou antes do previsto ou se algo doeu. Essas respostas são dados de saúde e nunca são enviadas à Anthropic.</li>
+      <li>O que você escrever para nós por e-mail, junto com o seu endereço de e-mail.</li>
+    </ul>
+
+    <h3>3.3 Da sua conta e do uso do app</h3>
+    <ul>
+      <li><strong>Login com a Apple</strong> (Sign in with Apple): um identificador que a Apple cria para você no Volare e os códigos de acesso que a Apple nos fornece. Não pedimos seu nome nem seu e-mail.</li>
+      <li><strong>Seus consentimentos</strong>: qual versão do texto você aceitou e quando.</li>
+      <li><strong>Registro de acesso</strong>: data e hora, endereço IP, porta de origem e o número da sua conta, a cada login e cada vez que você abre o app. A lei (Marco Civil da Internet) exige que guardemos esse registro.</li>
+      <li><strong>Notificações</strong>: se você permitir, o código que a Apple fornece para enviarmos avisos ao seu iPhone.</li>
+      <li><strong>O que o Volare cria para você</strong>: seus planos em todas as versões, cada treino e como ele foi em relação ao planejado.</li>
+      <li><strong>Os pedidos que enviamos à IA e as respostas dela</strong>.</li>
+      <li><strong>Registros técnicos</strong>: relatórios de erro e registros das chamadas ao nosso servidor, guardados por pouco tempo (seção 8).</li>
+    </ul>
+
+    <h3>3.4 O que nunca coletamos</h3>
+    <p>Sua localização, seus percursos ou mapas, seu fuso horário e os nomes dos seus aparelhos. O app não usa serviços de publicidade nem serviços de análise de terceiros.</p>
+
+    <h2 id="finalidades">4. Para que usamos seus dados</h2>
+    <ul>
+      <li>Montar o seu plano de treino, enviar cada treino ao Apple Watch e ajustar o plano conforme você treina, inclusive avisando por notificação quando o plano muda. As notificações têm uma linha de texto e nenhum número de saúde.</li>
+      <li>Calcular, no nosso servidor, os ritmos e as metas de cada treino e conferir as regras de segurança do plano.</li>
+      <li>Manter sua conta e seu login funcionando.</li>
+      <li>Dar suporte e corrigir erros.</li>
+      <li>Entender como o app está sendo usado, para melhorá-lo, usando apenas os nossos próprios registros.</li>
+      <li>Cumprir a lei e comprovar que você deu seu consentimento.</li>
+    </ul>
+    <p><strong>Como o plano é feito:</strong> a IA da Anthropic escolhe a estrutura do plano (que tipo de treino em cada dia, as fases e a intensidade) e escreve os textos. Nosso servidor calcula todos os números, como ritmos e distâncias, e confere as regras de segurança antes de você ver o plano. Nenhuma pessoa revisa cada plano antes de ele chegar a você. Você pode pedir explicações e uma revisão (seção 10).</p>
+    <p>Não usamos seus dados para publicidade e não os vendemos. Se um dia quisermos usá-los para outra finalidade, vamos avisar você antes e, quando a lei exigir, pedir um novo consentimento.</p>
+
+    <h2 id="base-legal">5. Base legal</h2>
+    <p>Dados de treino e de saúde são dados pessoais sensíveis. Por isso, usamos seus dados com base no seu <strong>consentimento</strong> (Lei Geral de Proteção de Dados, LGPD, art. 7º, I, e art. 11, I), que você dá na tela “Antes de começar” do app. Esse consentimento cobre:</p>
+    <ul>
+      <li>usar seus dados do Apple Saúde para montar e ajustar seus treinos;</li>
+      <li>enviar um resumo dos seus treinos à Anthropic (Claude), que escreve o plano;</li>
+      <li>o processamento desse resumo nos Estados Unidos;</li>
+      <li>a sua confirmação de que tem 18 anos ou mais.</li>
+    </ul>
+    <p>Todos os itens são obrigatórios: sem eles, o Volare não consegue treinar você. Duas exceções não dependem do consentimento: o registro de acesso, que guardamos por obrigação legal (LGPD, art. 7º, II, e Marco Civil da Internet), e o registro do seu consentimento depois que a conta é excluída, que guardamos para comprovar que pedimos e recebemos o consentimento.</p>
+
+    <h2 id="compartilhamento">6. Com quem compartilhamos</h2>
+    <p>Compartilhamos dados só com quem nos ajuda a fazer o Volare funcionar, e só o necessário.</p>
+    <dl>
+      <dt>Amazon Web Services (AWS), em São Paulo</dt>
+      <dd>Hospeda nosso servidor, o banco de dados e os backups. É também o serviço (Amazon SES) que envia ao Caio, e só a ele, e-mails de alerta quando algo falha. Esses alertas identificam você apenas pelo número da conta, sem dados de saúde.</dd>
+
+      <dt>Anthropic (Claude), nos Estados Unidos</dt>
+      <dd>Recebe o <strong>resumo de treinos</strong> e escreve o seu plano. O resumo traz seu histórico de treinos (um por linha nas últimas 8 semanas e, antes disso, totais por semana ou por mês), resultados de provas, pausas, como seu condicionamento evoluiu (como o VO2 máx.), como foi cada treino do plano, sua faixa de idade, seu objetivo, sua disponibilidade e suas preferências. Ele vai com um identificador aleatório e <strong>nunca</strong> leva seu nome, seu e-mail, sua data de nascimento exata, seu sexo, suas respostas às perguntas depois do treino nem os dados brutos dos sensores. A Anthropic não usa esses dados para treinar seus modelos. Pelas regras dela, ela apaga os pedidos em até 30 dias, mas pode guardar por até 2 anos um conteúdo que seus sistemas sinalizem como possível violação das regras de uso.</dd>
+
+      <dt>Apple</dt>
+      <dd>Fornece o login (Sign in with Apple), o envio de notificações e o TestFlight, por onde o beta é distribuído. Se você enviar comentários ou relatos de falha pelo TestFlight, a Apple os repassa para nós. O e-mail do Volare (privacidade@ e contato@) funciona no iCloud+, da Apple; poderemos trocar de provedor de e-mail e atualizaremos esta política. A Apple segue a sua própria política de privacidade.</dd>
+
+      <dt>UptimeRobot</dt>
+      <dd>Só verifica se o nosso servidor está no ar e avisa o Caio quando ele cai. Não recebe nenhum dado seu.</dd>
+
+      <dt>Caio Gazzola</dt>
+      <dd>Pode ver seus dados na área administrativa do Volare para dar suporte e corrigir problemas. Durante o beta, essas consultas ainda não ficam registradas. O registro de acesso nunca aparece na área administrativa.</dd>
+
+      <dt>Autoridades</dt>
+      <dd>Só quando a lei exigir. O registro de acesso só é entregue com ordem judicial.</dd>
+    </dl>
+
+    <h2 id="transferencia">7. Transferência para fora do Brasil</h2>
+    <p>Os dados que o Volare guarda ficam no Brasil, nos servidores da AWS em São Paulo. A única transferência que fazemos para fora do país é o envio do resumo de treinos à Anthropic, nos Estados Unidos. Como os Estados Unidos não têm uma decisão de adequação da Autoridade Nacional de Proteção de Dados (ANPD), essa transferência se baseia no seu consentimento específico (LGPD, art. 33, VIII), dado na tela “Antes de começar”.</p>
+    <p>Os serviços da Apple (como login, notificações, TestFlight e e-mail) e o GitHub, que hospeda este site, podem tratar dados fora do Brasil, segundo as políticas deles.</p>
+
+    <h2 id="retencao">8. Por quanto tempo guardamos</h2>
+    <dl>
+      <dt>Enquanto sua conta existir</dt>
+      <dd>Seus dados do Apple Saúde, o que você nos informou, seus planos em todas as versões, seus treinos e seus consentimentos. No beta, não apagamos contas inativas automaticamente.</dd>
+
+      <dt>Pedidos e respostas da IA</dt>
+      <dd>Até 2 anos, ou até você excluir a conta, o que acontecer primeiro. Na Anthropic, veja os prazos na seção 6.</dd>
+
+      <dt>Registro de acesso</dt>
+      <dd>6 meses para cada registro, mesmo depois que você exclui a conta, porque a lei exige.</dd>
+
+      <dt>Relatórios de erro e registros do servidor</dt>
+      <dd>Relatórios de erro, 30 dias. Registros das chamadas ao servidor, 14 dias.</dd>
+
+      <dt>Backups</dt>
+      <dd>30 dias. Depois que você exclui a conta, seus dados somem dos backups em até 30 dias.</dd>
+
+      <dt>Depois que você exclui a conta</dt>
+      <dd>Guardamos só o registro do seu consentimento (versão do texto e data), sem dados de saúde, pelo tempo necessário para comprovar que você consentiu.</dd>
+    </dl>
+
+    <h2 id="seguranca">9. Segurança</h2>
+    <ul>
+      <li>Toda a comunicação entre o app e o nosso servidor usa HTTPS.</li>
+      <li>Seus dados de saúde, suas respostas depois do treino, sua data de nascimento, seu sexo e os códigos de acesso da Apple ficam criptografados no banco de dados, e por isso também nos backups.</li>
+    </ul>
+    <p>Nenhum sistema é totalmente seguro. Se houver um incidente de segurança que possa trazer risco ou dano relevante a você, vamos avisar você e a ANPD, como a lei exige.</p>
+
+    <h2 id="direitos">10. Seus direitos e como exercê-los</h2>
+    <p>Pela LGPD, você pode, sem custo:</p>
+    <ul>
+      <li>confirmar se tratamos seus dados e ter acesso a eles;</li>
+      <li>receber uma cópia dos seus dados (portabilidade);</li>
+      <li>corrigir dados incompletos, errados ou desatualizados (os dados que vêm do Apple Saúde podem ser corrigidos no próprio Apple Saúde);</li>
+      <li>pedir a anonimização, o bloqueio ou a eliminação de dados desnecessários ou excessivos;</li>
+      <li>pedir a eliminação dos dados tratados com o seu consentimento;</li>
+      <li>saber com quem compartilhamos seus dados;</li>
+      <li>saber que pode não dar o consentimento e o que acontece nesse caso (o Volare não consegue treinar você);</li>
+      <li>retirar o seu consentimento;</li>
+      <li>pedir explicações sobre como seu plano foi feito e pedir a revisão de decisões tomadas de forma automatizada;</li>
+      <li>reclamar à <a href="https://www.gov.br/anpd/">Autoridade Nacional de Proteção de Dados (ANPD)</a>.</li>
+    </ul>
+    <p><strong>Como pedir:</strong> escreva para <a href="mailto:privacidade@volarerun.com">privacidade@volarerun.com</a>. Durante o beta, todos os pedidos, inclusive a cópia dos seus dados, são feitos por esse e-mail; a exportação dentro do app virá depois do beta. Enviamos a cópia dos seus dados em até 15 dias. Antes de atender, podemos pedir que você confirme que a conta é sua.</p>
+
+    <h2 id="consentimento">11. Retirar o consentimento ou excluir a conta</h2>
+    <h3>Retirar o consentimento</h3>
+    <p>Você pode retirar o consentimento quando quiser, no app ou escrevendo para <a href="mailto:privacidade@volarerun.com">privacidade@volarerun.com</a>. Você também pode desligar o acesso do Volare ao Apple Saúde nos Ajustes do iPhone. Em qualquer desses casos, o Volare congela o seu treino: deixa de ajustar o plano e de criar planos novos. <strong>Retirar o consentimento não apaga seus dados.</strong> Eles continuam guardados, como descrito na seção 8, até você excluir a conta. Assim você pode voltar a treinar de onde parou.</p>
+
+    <h3>Excluir a conta</h3>
+    <p>No app, confirme sua identidade com o login da Apple e confirme a exclusão. A exclusão é imediata: apagamos seus dados de uma vez e revogamos, na Apple, o acesso do Volare ao seu login. Ficam só as exceções da seção 8 (registro de acesso por 6 meses, o registro do consentimento e os backups por até 30 dias). Se você excluir sua conta Apple, também excluímos sua conta no Volare. Apagar o app do iPhone não exclui a conta.</p>
+
+    <h2 id="idade">12. Só para maiores de 18 anos</h2>
+    <p>O Volare é só para pessoas com 18 anos ou mais. Se você tem menos de 18 anos, não use o app.</p>
+
+    <h2 id="site">13. Este site</h2>
+    <p>O site volarerun.com não usa cookies, não tem serviços de análise e não carrega nada de terceiros. Ele é hospedado pelo GitHub Pages, do GitHub, nos Estados Unidos, que pode registrar o endereço IP de quem visita o site, segundo a política de privacidade do GitHub.</p>
+
+    <h2 id="mudancas">14. Mudanças nesta política</h2>
+    <p>Esta é a política do beta. Quando ela mudar, vamos atualizar a data no topo desta página. Se a mudança afetar o que fazemos com seus dados, vamos avisar você antes e, quando a lei exigir, pedir um novo consentimento. Quando a empresa do Volare for aberta e se tornar a controladora dos dados, também vamos atualizar esta política e avisar você.</p>
+    <p>Dúvidas? Escreva para <a href="mailto:privacidade@volarerun.com">privacidade@volarerun.com</a>.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <ul>
+        <li><a href="../">Página inicial do Volare</a></li>
+        <li><a href="../privacy/" hreflang="en" lang="en">Privacy policy in English</a></li>
+      </ul>
+      <p>Controlador: Caio Gazzola · <a href="mailto:privacidade@volarerun.com">privacidade@volarerun.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
